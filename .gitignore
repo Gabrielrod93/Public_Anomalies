@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.joblib
+data/processed/*.csv
+reports/*.csv
+!data/processed/.gitkeep
+!reports/.gitkeep
